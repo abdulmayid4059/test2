@@ -12,6 +12,7 @@
 
 /* Fill in information from Blynk Device Info here */
 #define BLYNK_TEMPLATE_ID "TMPL6i2vWQPeV"
+//
 #define BLYNK_TEMPLATE_NAME "mayid"
 #define BLYNK_AUTH_TOKEN "QCc6s3WGrahIgZFyp3-axFWLokh8y9Kr"
 
